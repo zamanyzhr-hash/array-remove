@@ -1,0 +1,9 @@
+C:\Users\almas\Desktop\New folder\array remove\array remove\bin\Debug\array remove.exe.config
+C:\Users\almas\Desktop\New folder\array remove\array remove\bin\Debug\array remove.exe
+C:\Users\almas\Desktop\New folder\array remove\array remove\bin\Debug\array remove.pdb
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array remove.csprojResolveAssemblyReference.cache
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array_remove.Form1.resources
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array_remove.Properties.Resources.resources
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array remove.csproj.GenerateResource.Cache
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array remove.exe
+C:\Users\almas\Desktop\New folder\array remove\array remove\obj\Debug\array remove.pdb
